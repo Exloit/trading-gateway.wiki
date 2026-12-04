@@ -15,8 +15,8 @@ TradingGateway 接收 TradingView 告警，持久化到 SQLite，并按策略绑
 
 ## 页面
 
-- [快速开始](Quick-Start)
-- [TradingView 与 Webhook](Webhook)
-- [账户、路由和数量](Accounts-and-Sizing)
-- [部署、管理和排错](Operations)
-- [测试与验收](Testing)
+- [快速开始](https://github.com/Exloit/trading-gateway/wiki/Quick-Start)
+- [TradingView 与 Webhook](https://github.com/Exloit/trading-gateway/wiki/Webhook)
+- [账户、路由和数量](https://github.com/Exloit/trading-gateway/wiki/Accounts-and-Sizing)
+- [部署、管理和排错](https://github.com/Exloit/trading-gateway/wiki/Operations)
+- [测试与验收](https://github.com/Exloit/trading-gateway/wiki/Testing)

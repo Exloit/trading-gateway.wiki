@@ -20,4 +20,4 @@ printf '{"secret":"%s","signal_id":"local-%s","action":"buy","symbol":"BTC/USDT"
     http://127.0.0.1:8080/api/v1/webhook/btc-spot
 ```
 
-收到 HTTP `202` 后，使用管理接口 `GET /api/v1/orders` 查看本地模拟成交。接入交易所测试环境后，使用 `GET /api/v1/testnet-orders` 并在交易所另行确认订单结果。 [管理接口](Operations)
+收到 HTTP `202` 后，使用管理接口 `GET /api/v1/orders` 查看本地模拟成交。接入交易所测试环境后，使用 `GET /api/v1/testnet-orders` 并在交易所另行确认订单结果。 [管理接口](https://github.com/Exloit/trading-gateway/wiki/Operations)
