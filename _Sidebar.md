@@ -1,6 +1,7 @@
 - [手册首页](https://github.com/Exloit/trading-gateway/wiki/Home)
 - [快速开始](https://github.com/Exloit/trading-gateway/wiki/Quick-Start)
 - [TradingView 与 Webhook](https://github.com/Exloit/trading-gateway/wiki/Webhook)
+- [普通告警与飞书](https://github.com/Exloit/trading-gateway/wiki/Notifications)
 - [账户、路由和数量](https://github.com/Exloit/trading-gateway/wiki/Accounts-and-Sizing)
 - [部署、管理和排错](https://github.com/Exloit/trading-gateway/wiki/Operations)
 - [测试与验收](https://github.com/Exloit/trading-gateway/wiki/Testing)
