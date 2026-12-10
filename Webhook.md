@@ -25,7 +25,7 @@
 | `symbol` | 用于订单路由。现货示例为 `BTC/USDT`，永续示例为 `BTC/USDT:USDT`。Bybit 实盘自动识别路由也可接收 `BYBIT:SOLUSDT.P` |
 | `action` | 现货 `buy`、`sell`，永续 `open_long`、`open_short`、`close_long`、`close_short`、`reverse_long`、`reverse_short` |
 | `order_type` | `market` 或 `limit`。限价单还须传正数字符串 `price`。远端反转限市价 |
-| `quantity` / `quantity_percent` | 两者择一。数量单位是基础币，百分比是大于 0 且不超过 100 的字符串 |
+| `quantity` / `quantity_percent` | 两者择一。数量单位是基础币，百分比是大于 0 且不超过 100 的字符串。永续 `close_long` 和 `close_short` 按当前实际仓位全平，忽略此处传入的数量或百分比 |
 | `reason`、`trigger_price`、`source_ticker`、`source_name` | 可选的飞书展示信息。`trigger_price` 是策略触发价。订单限价填写 `price` |
 
 HTTP `202` 表示告警和任务已落库，`200` 表示重复信号，`401` 表示鉴权失败，`422` 表示信号格式有误。成交状态以网关订单查询及交易所记录为准。
